@@ -38,8 +38,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=drdonoso&theme=github-dark&hide_border=true">
-    <img alt="David's contribution streak" src="https://streak-stats.demolab.com/?user=drdonoso&theme=default&hide_border=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.vercel.app/?user=drdonoso&theme=github-dark&hide_border=true">
+    <img alt="David's contribution streak" src="https://streak-stats.vercel.app/?user=drdonoso&theme=default&hide_border=true">
   </picture>
 </p>
 
