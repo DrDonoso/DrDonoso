@@ -59,4 +59,4 @@
 
 ### ⚒️ Work
 
-- [Microsoft](https://www.microsoft.com/) as a Cloud and DevOps Consultant. (November 2021 - Now)
+- [Microsoft](https://www.microsoft.com/) as a Cloud &amp; DevOps Consultant. (November 2021 - Now)
