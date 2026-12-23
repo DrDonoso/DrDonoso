@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 156" width="1040" height="156" role="img" aria-labelledby="title desc">
+  <title id="title">David Rodríguez Donoso · DrDonoso</title>
+  <desc id="desc">A greeting from Barcelona at sunset.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1040" height="156" rx="14"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#101d38"/><stop offset=".47" stop-color="#403c68"/>
+      <stop offset=".78" stop-color="#bf635e"/><stop offset="1" stop-color="#ffac54"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#0a1424"/><stop offset=".57" stop-color="#0e192d"/>
+      <stop offset=".7" stop-color="#101b31" stop-opacity=".9"/><stop offset=".85" stop-color="#101b31" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe298"/><stop offset=".55" stop-color="#ffac45"/><stop offset="1" stop-color="#fb7051"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ff9a40" stop-opacity=".8"/><stop offset="1" stop-color="#ff7161" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="windows" width="21" height="17" patternUnits="userSpaceOnUse">
+      <path stroke="#ffbc5e" stroke-width="3" d="M3 4h3m6 9h3"/><path stroke="#6a76a0" stroke-width="3" d="M12 4h3"/>
+    </pattern>
+    <pattern id="glass" width="10" height="9" patternUnits="userSpaceOnUse">
+      <path fill="#443f69" d="M0 0h8v6H0z"/><path fill="#856185" d="M0 0h3v6H0z"/>
+    </pattern>
+    <g id="tower">
+      <path d="M-10 115l2-38 2-38 3-21 3-7 3 7 3 21 2 38 2 38Z"/>
+      <path d="M0 14V3m-3 4h6" stroke="#11192f" stroke-width="3"/>
+      <path d="M0 0l3 4-3 4-3-4Z"/>
+      <path d="M0 34v6m-1 7v9m2 8v9m-2 9v11" stroke="#bd7853" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <g transform="translate(260 -6) scale(.75)">
+      <rect width="1040" height="224" fill="url(#sky)"/>
+      <ellipse cx="858" cy="146" rx="217" ry="184" fill="url(#haze)"/>
+      <circle cx="858" cy="148" r="86" fill="url(#sun)"/>
+      <path d="M445 224 581 184l73-29 24 4 31-17 51 6 21 14 56 13 50-6 24-14 34-4 37-28 12-1 46-26v128H445Z" fill="#6a4965"/>
+      <path stroke="#ffd09a" stroke-linecap="round" opacity=".42" d="M694 107h61m-29 5h70m91-15h62m10 0h8m-55 5h23m-242 31h28m202-8h96"/>
+      <path d="M620 17h2m122 28h2m-54 23h2m-46 35h2m169-85h2m52 25h2m62-14h2m61 49h2m15-62h2M758 79h2m152-18h2" stroke="#fff0cc" stroke-width="2" opacity=".85"/>
+      <path d="M716 30v10m-5-5h10m62 21v6m-3-3h6m185-15v10m-5-5h10" stroke="#ffe4aa" stroke-width="1.5"/>
+      <path d="M615 205v-27h40v-12h10v-5h9v5h19v-9h26v-7h10v-14h20v14h10v11h26v12h111v-12h9v-11h17v-12h9v23h12v-13h50v-3h10v-8h14v10h23v77H615Z" fill="#34304f"/>
+      <path d="M646 187h30l17-61-6-9 15-56-8 55 5 8-13 63h31l-28 7h-43Z" fill="#282840"/>
+      <path d="M691 124q-27-20 8-43m-7 43q31-5 20-29" fill="none" stroke="#282840" stroke-width="3"/>
+      <path d="M944 183v-50c0-26 6-54 22-54s22 28 22 54v50Z" fill="#171e39"/>
+      <path d="M946 179v-48c0-23 6-48 19-48 11 0 15 27 15 48v48Z" fill="url(#glass)"/>
+      <path d="M946 124v37m5-59-2 8m6 30v9m14-50v7m1 11v7" stroke="#fe9d47" stroke-width="2.5"/>
+      <g fill="#11192f">
+        <path d="M767 202v-38l17-20 14 6 10-34 7 17 14-83 15 85 5-12 8 30 12-12 16 23v38Z"/>
+        <path d="M829 64V28m-9 11h18" stroke="#11192f" stroke-width="5"/>
+        <use href="#tower" transform="translate(778 80) scale(.91)"/>
+        <use href="#tower" transform="translate(801 57) scale(1.12)"/>
+        <use href="#tower" transform="translate(855 57) scale(1.12)"/>
+        <use href="#tower" transform="translate(878 80) scale(.91)"/>
+        <path d="M812 154l17-22 16 22Z" fill="#c57651"/>
+        <path d="M806 166l23-29 22 29Z"/>
+        <circle cx="829" cy="157" r="5" fill="#ffbd57"/>
+      </g>
+      <path d="M614 199h40v-9h22v-10h29v-16h20v10h16v-8h15v18h21v-11h18v8h20v-10h29v8h33v-13h18v5h9v-13h17v22h19v-10h31v10h15v-17h24v-13h30v74H614Z" fill="#1d2440"/>
+      <path d="M681 209v-22h32v-18h9v20h22v-15h10v24h15v-11h28v9h30v-17h13v10h25v-5h23v-6h25v16h23v-15h36v15h22v-24h16v-10h30v47Z" fill="url(#windows)" opacity=".91"/>
+      <path d="M610 209h66v-9h28v-6h13v11h32v-7h24v-6h10v6h12v-11h21v10h14v-8h27v14h15v-10h22v-9h9v7h11v6h38v-10h24v4h17v-7h29v-8h18v48H610Z" fill="#0b1426"/>
+      <path d="M723 213h82m11 0h13m23 0h49m26 0h55m-243 6h22m21 0h14m104 0h41m62-6h31" stroke="#495178" stroke-width="2" opacity=".65"/>
+      <path d="M798 213h6m26 5h17m13-5h17m-66 5h4m113-5h8m55 6h6" stroke="#ef9b49" stroke-width="2"/>
+    </g>
+    <rect width="1040" height="156" fill="url(#night)"/>
+    <path d="m39 36 9 8-9 8m15 0h11" stroke="#ffbf55" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="78" y="52" font-family="Consolas, 'SFMono-Regular', monospace" font-size="23" fill="#ffc467">Hi, I'm</text>
+    <text x="35" y="114" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="53" letter-spacing="-1.5" font-weight="700" fill="#f7faff">David Rodríguez Donoso<tspan fill="#ffbc50">.</tspan></text>
+  </g>
+</svg>

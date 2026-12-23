@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="36" viewBox="0 0 116 36" role="img">
+  <title>LinkedIn</title>
+  <style>
+    .badge { fill:#f7f9fc; stroke:#d6deea } text { fill:#172539 }
+    @media (prefers-color-scheme: dark) { .badge { fill:#131c2a; stroke:#2d3b50 } text { fill:#f0f6fc } }
+  </style>
+  <rect class="badge" x=".5" y=".5" width="115" height="35" rx="8"/>
+  <rect x="13.5" y="9.5" width="17" height="17" rx="3.3" fill="#146ec1"/>
+  <path d="M18 17v5.5m3.5-5.5v5.5m0-3a2.5 2.5 0 0 1 5 0v3M18 14.25v.15" stroke="#fff" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+  <text x="40" y="23" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="14" font-weight="600">LinkedIn</text>
+</svg>

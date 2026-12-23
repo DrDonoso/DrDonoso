@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="36" viewBox="0 0 174 36" role="img">
+  <title>drdonoso.com</title>
+  <rect x=".5" y=".5" width="173" height="35" rx="8" fill="#ffbd52" stroke="#f5a42f"/>
+  <g fill="none" stroke="#141e30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="22" cy="18" r="8"/>
+    <ellipse cx="22" cy="18" rx="3.6" ry="8"/>
+    <path d="M14 18h16m120 5 10-10m-8 0h8v8"/>
+  </g>
+  <text x="40" y="23" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="14" font-weight="600" fill="#141e30">drdonoso.com</text>
+</svg>

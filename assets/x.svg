@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="36" viewBox="0 0 142 36" role="img">
+  <title>@dr_donoso on X</title>
+  <style>
+    svg { color:#172539 } rect { fill:#f7f9fc; stroke:#d6deea }
+    @media (prefers-color-scheme: dark) { svg { color:#f0f6fc } rect { fill:#131c2a; stroke:#2d3b50 } }
+  </style>
+  <rect x=".5" y=".5" width="141" height="35" rx="8"/>
+  <path d="M14.5 10.5h4.2l10.8 15h-4.2zM15.3 25.5l5.6-6.3m2.3-2.5 5.5-6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="40" y="23" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="14" font-weight="600" fill="currentColor">@dr_donoso</text>
+</svg>

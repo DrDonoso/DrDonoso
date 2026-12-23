@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="236" viewBox="0 0 406 236" role="img">
+<title>1,036 contributions in the past year, 2,329 all time</title>
+<style>
+  :root { --paper:#f7f9fc; --line:#d6deea; --ink:#172539; --muted:#53647a; --amber:#b75c00; --blue:#176bba; --purple:#7848c9; --cyan:#107993 }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper:#131c2a; --line:#2d3b50; --ink:#f0f6fc; --muted:#a8bbd2; --amber:#ffc15c; --blue:#78b7ff; --purple:#c3a0ff; --cyan:#65d7eb }
+  }
+  text { font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Arial,sans-serif; font-variant-numeric:tabular-nums }
+</style>
+<rect x="2.5" y="2.5" width="401" height="231" rx="12" fill="var(--paper)" stroke="var(--line)"/>
+<text x="22" y="32" text-anchor="start" font-size="17" font-weight="650" fill="var(--ink)">Weekly contributions</text>
+<path d="M371 31l10-10m-8 0h8v8" fill="none" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="22" y="66" text-anchor="start" font-size="24" font-weight="650" fill="var(--ink)">1,036</text>
+<text x="103" y="65" text-anchor="start" font-size="14" font-weight="400" fill="var(--muted)">past year</text>
+<text x="219" y="66" text-anchor="start" font-size="24" font-weight="650" fill="var(--ink)">2,329</text>
+<text x="300" y="65" text-anchor="start" font-size="14" font-weight="400" fill="var(--muted)">all time</text>
+<linearGradient id="glow" x2="0" y2="1"><stop stop-color="#ffb442" stop-opacity=".48"/><stop offset="1" stop-color="#ffb442" stop-opacity=".03"/></linearGradient>
+<path stroke="var(--line)" d="M48 88h327" stroke-dasharray="3 3"/>
+<text x="40" y="92" text-anchor="end" font-size="11" font-weight="400" fill="var(--muted)">140</text>
+<path stroke="var(--line)" d="M48 140h327" stroke-dasharray="3 3"/>
+<text x="40" y="144" text-anchor="end" font-size="11" font-weight="400" fill="var(--muted)">70</text>
+<path stroke="var(--line)" d="M48 192h327" stroke-dasharray="3 3"/>
+<text x="40" y="196" text-anchor="end" font-size="11" font-weight="400" fill="var(--muted)">0</text>
+<path d="M48.0,192.0 54.3,192.0 60.6,192.0 66.9,192.0 73.2,192.0 79.4,192.0 85.7,192.0 92.0,192.0 98.3,192.0 104.6,192.0 110.9,192.0 117.2,192.0 123.5,192.0 129.8,192.0 136.0,192.0 142.3,192.0 148.6,181.6 154.9,189.8 161.2,192.0 167.5,192.0 173.8,191.3 180.1,189.0 186.3,192.0 192.6,192.0 198.9,192.0 205.2,149.7 211.5,175.7 217.8,157.8 224.1,114.0 230.4,115.5 236.7,143.0 242.9,93.2 249.2,183.1 255.5,192.0 261.8,191.3 268.1,192.0 274.4,191.3 280.7,192.0 287.0,192.0 293.2,183.8 299.5,186.1 305.8,163.8 312.1,122.2 318.4,149.7 324.7,176.4 331.0,166.0 337.3,187.5 343.6,91.0 349.8,192.0 356.1,190.5 362.4,178.6 368.7,185.3 375.0,167.5V192H48Z" fill="url(#glow)"/>
+<path d="M48.0,192.0 54.3,192.0 60.6,192.0 66.9,192.0 73.2,192.0 79.4,192.0 85.7,192.0 92.0,192.0 98.3,192.0 104.6,192.0 110.9,192.0 117.2,192.0 123.5,192.0 129.8,192.0 136.0,192.0 142.3,192.0 148.6,181.6 154.9,189.8 161.2,192.0 167.5,192.0 173.8,191.3 180.1,189.0 186.3,192.0 192.6,192.0 198.9,192.0 205.2,149.7 211.5,175.7 217.8,157.8 224.1,114.0 230.4,115.5 236.7,143.0 242.9,93.2 249.2,183.1 255.5,192.0 261.8,191.3 268.1,192.0 274.4,191.3 280.7,192.0 287.0,192.0 293.2,183.8 299.5,186.1 305.8,163.8 312.1,122.2 318.4,149.7 324.7,176.4 331.0,166.0 337.3,187.5 343.6,91.0 349.8,192.0 356.1,190.5 362.4,178.6 368.7,185.3 375.0,167.5" fill="none" stroke="var(--amber)" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="375" cy="167.5" r="4.2" fill="var(--amber)" stroke="var(--paper)"/>
+<text x="48" y="215" text-anchor="middle" font-size="12" font-weight="500" fill="var(--muted)">Dec &#x27;25</text>
+<text x="130" y="215" text-anchor="middle" font-size="12" font-weight="500" fill="var(--muted)">Mar</text>
+<text x="212" y="215" text-anchor="middle" font-size="12" font-weight="500" fill="var(--muted)">Jun</text>
+<text x="293" y="215" text-anchor="middle" font-size="12" font-weight="500" fill="var(--muted)">Sep</text>
+<text x="375" y="215" text-anchor="middle" font-size="12" font-weight="500" fill="var(--muted)">Dec &#x27;26</text>
+</svg>

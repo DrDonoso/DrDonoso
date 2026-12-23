@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="36" viewBox="0 0 115 36" role="img">
+  <title>Untappd</title>
+  <style>
+    rect { fill:#f7f9fc; stroke:#d6deea } path { stroke:#b75c00 } text { fill:#172539 }
+    @media (prefers-color-scheme: dark) {
+      rect { fill:#131c2a; stroke:#2d3b50 } path { stroke:#ffc15c } text { fill:#f0f6fc }
+    }
+  </style>
+  <rect x=".5" y=".5" width="114" height="35" rx="8"/>
+  <path transform="translate(12 8) scale(.8333)" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"
+        d="M3.5 8h13l-.6 12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Zm13 1h3a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-3.4M7.5 11v6m5-6v6M4 8C.7 4 5 2 7 4c1-3 5-3 6 0 4-2 6 3 3 4"/>
+  <text x="40" y="23" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="14" font-weight="600">Untappd</text>
+</svg>
