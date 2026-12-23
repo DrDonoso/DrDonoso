@@ -3,10 +3,12 @@
 **Cloud & DevOps Consultant** at [Microsoft](https://www.microsoft.com/) since November 2021 · Barcelona<br>
 I enjoy supporting open source and building self-hosted apps.
 
-[![drdonoso.com](assets/website.svg)](https://drdonoso.com)
-[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/drdonoso)
-[![@dr_donoso on X](assets/x.svg)](https://twitter.com/dr_donoso)
-[![Untappd](assets/untappd.svg)](https://untappd.com/user/DrDonoso)
+<p>
+  <a href="https://drdonoso.com"><img height="32" alt="drdonoso.com" src="assets/website.svg"></a>
+  <a href="https://www.linkedin.com/in/drdonoso"><img height="32" alt="LinkedIn" src="assets/linkedin.svg"></a>
+  <a href="https://twitter.com/dr_donoso"><img height="32" alt="@dr_donoso on X" src="assets/x.svg"></a>
+  <a href="https://untappd.com/user/DrDonoso"><img height="32" alt="Untappd" src="assets/untappd.svg"></a>
+</p>
 
 **Cloud & CLI** &nbsp; `Azure` `PowerShell` `Shell` &nbsp; · &nbsp; **Code** &nbsp; `C#` `Python` `TypeScript`
 
