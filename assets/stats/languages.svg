@@ -14,14 +14,14 @@
 <circle cx="215" cy="55.0" r="4.8" fill="#a686ed"/>
 <text x="230" y="59.5" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">C#</text>
 <text x="380" y="59.5" text-anchor="end" font-size="14" font-weight="650" fill="var(--ink)">5</text>
-<circle cx="105" cy="118" r="64" fill="none" stroke="#f8b448" stroke-width="19" pathLength="100" stroke-dasharray="24.450 100" transform="rotate(22.500 105 118)"/>
+<circle cx="105" cy="118" r="64" fill="none" stroke="#f8b448" stroke-width="19" pathLength="100" stroke-dasharray="30.700 100" transform="rotate(22.500 105 118)"/>
 <circle cx="215" cy="80.0" r="4.8" fill="#f8b448"/>
 <text x="230" y="84.5" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">Python</text>
-<text x="380" y="84.5" text-anchor="end" font-size="14" font-weight="650" fill="var(--ink)">4</text>
-<circle cx="105" cy="118" r="64" fill="none" stroke="#538ef2" stroke-width="19" pathLength="100" stroke-dasharray="24.450 100" transform="rotate(112.500 105 118)"/>
+<text x="380" y="84.5" text-anchor="end" font-size="14" font-weight="650" fill="var(--ink)">5</text>
+<circle cx="105" cy="118" r="64" fill="none" stroke="#538ef2" stroke-width="19" pathLength="100" stroke-dasharray="18.200 100" transform="rotate(135.000 105 118)"/>
 <circle cx="215" cy="105.0" r="4.8" fill="#538ef2"/>
 <text x="230" y="109.5" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">TypeScript</text>
-<text x="380" y="109.5" text-anchor="end" font-size="14" font-weight="650" fill="var(--ink)">4</text>
+<text x="380" y="109.5" text-anchor="end" font-size="14" font-weight="650" fill="var(--ink)">3</text>
 <circle cx="105" cy="118" r="64" fill="none" stroke="#f07869" stroke-width="19" pathLength="100" stroke-dasharray="5.700 100" transform="rotate(202.500 105 118)"/>
 <circle cx="215" cy="130.0" r="4.8" fill="#f07869"/>
 <text x="230" y="134.5" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">Astro</text>
