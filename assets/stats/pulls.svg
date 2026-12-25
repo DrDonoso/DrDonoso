@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="82" viewBox="0 0 200 82" role="img">
-<title>117 Merged PRs</title>
+<title>124 Merged PRs</title>
 <style>
   :root { --paper:#f7f9fc; --line:#d6deea; --ink:#172539; --muted:#53647a; --amber:#b75c00; --blue:#176bba; --purple:#7848c9; --cyan:#107993 }
   @media (prefers-color-scheme: dark) {
@@ -9,6 +9,6 @@
 </style>
 <rect x="2.5" y="2.5" width="195" height="77" rx="12" fill="var(--paper)" stroke="var(--line)"/>
 <g transform="translate(61 19) scale(.92)" fill="none" stroke="var(--purple)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10m0-10c0 5 11 1 12 10"/><circle cx="6" cy="4.7" r="2.3"/><circle cx="6" cy="19.3" r="2.3"/><circle cx="18" cy="19.3" r="2.3"/></g>
-<text x="115" y="40" text-anchor="middle" font-size="28" font-weight="650" fill="var(--ink)">117</text>
+<text x="115" y="40" text-anchor="middle" font-size="28" font-weight="650" fill="var(--ink)">124</text>
 <text x="100" y="64" text-anchor="middle" font-size="14" font-weight="500" fill="var(--muted)">Merged PRs</text>
 </svg>
