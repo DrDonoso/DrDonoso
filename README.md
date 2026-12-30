@@ -1,6 +1,7 @@
 [![Hi, I'm David Rodríguez Donoso](assets/barcelona.svg)](https://drdonoso.com)
 
 **Cloud & DevOps Consultant** at [Microsoft](https://www.microsoft.com/) since November 2021 · Barcelona<br>
+Former **Software Development Engineer** at [Plain Concepts](https://www.plainconcepts.com/)<br>
 I enjoy supporting open source and building self-hosted apps.
 
 <p>
